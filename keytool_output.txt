@@ -1,0 +1,37 @@
+Keystore type: PKCS12
+Keystore provider: SUN
+
+Your keystore contains 1 entry
+
+Alias name: key0
+Creation date: 22-Jan-2026
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: CN=User, OU=Dev, O=Self, L=City, ST=State, C=US
+Issuer: CN=User, OU=Dev, O=Self, L=City, ST=State, C=US
+Serial number: 73dfa3376c88c2af
+Valid from: Thu Jan 22 16:19:09 IST 2026 until: Mon Jun 09 16:19:09 IST 2053
+Certificate fingerprints:
+	 SHA1: A9:F1:A5:7B:23:E0:33:A0:30:70:F0:CF:2D:31:FD:95:5A:ED:24:14
+	 SHA256: A2:82:ED:11:87:A7:8B:3A:73:FC:28:C5:9D:C7:A8:6A:5E:24:BE:60:DD:16:91:5E:FB:B7:98:E3:5D:91:3B:8B
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 06 27 D4 8E E1 FB CF B9   BD 40 72 C3 C3 CC 49 32  .'.......@r...I2
+0010: 7A D7 AE 3D                                        z..=
+]
+]
+
+
+
+*******************************************
+*******************************************
+
+
