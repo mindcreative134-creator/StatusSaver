@@ -135,7 +135,7 @@ fun SettingsScreen() {
                     SettingItem(
                         icon = Icons.Default.FolderOpen,
                         title = "Storage Location",
-                        subtitle = "Pictures/StatusSaver & Movies/StatusSaver",
+                        subtitle = "Pictures/StatusSaver & Videos/StatusSaver",
                         onClick = {
                             try {
                                 // Try to open the folder in a file manager
@@ -156,7 +156,7 @@ fun SettingsScreen() {
                                     }
                                     context.startActivity(Intent.createChooser(intent, "Open Files"))
                                 } catch (ex: Exception) {
-                                    Toast.makeText(context, "Saved to Pictures/StatusSaver and Movies/StatusSaver", Toast.LENGTH_LONG).show()
+                                    Toast.makeText(context, "Saved to Pictures/StatusSaver & Videos/StatusSaver", Toast.LENGTH_LONG).show()
                                 }
                             }
                         }
@@ -201,7 +201,7 @@ fun SettingsScreen() {
                             val shareIntent = Intent(Intent.ACTION_SEND).apply {
                                 type = "text/plain"
                                 putExtra(Intent.EXTRA_SUBJECT, "Status Saver App")
-                                putExtra(Intent.EXTRA_TEXT, "Download Status Saver app to save WhatsApp statuses! Check it out.")
+                                putExtra(Intent.EXTRA_TEXT, "Download Status Saver app to save statuses instantly! Check it out.")
                             }
                             context.startActivity(Intent.createChooser(shareIntent, "Share App"))
                         }
@@ -370,7 +370,7 @@ fun SettingsScreen() {
                     HorizontalDivider(color = DividerColor)
                     Spacer(modifier = Modifier.height(12.dp))
                     Text(
-                        "Save WhatsApp & WA Business statuses (photos & videos) directly to your gallery with one tap.",
+                        "Save status photos and videos directly to your gallery with one tap.",
                         fontSize = 13.sp,
                         color = TextSecondary,
                         textAlign = TextAlign.Center,

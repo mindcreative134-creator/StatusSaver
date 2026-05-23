@@ -127,7 +127,7 @@ fun HomeScreen() {
                         Spacer(modifier = Modifier.width(10.dp))
                         Column {
                             Text("Status Saver", fontWeight = FontWeight.ExtraBold, color = TextPrimary, fontSize = 17.sp, lineHeight = 18.sp)
-                            Text(if (isBusiness) "WA Business" else "WhatsApp", fontSize = 11.sp, color = GreenPrimary, fontWeight = FontWeight.SemiBold)
+                            Text(if (isBusiness) "Business Status" else "Personal Status", fontSize = 11.sp, color = GreenPrimary, fontWeight = FontWeight.SemiBold)
                         }
                     }
                 },
@@ -245,7 +245,7 @@ fun HomeScreen() {
                                 )
                                 Spacer(modifier = Modifier.height(8.dp))
                                 Text(
-                                    "View some statuses in WhatsApp first, then come back.",
+                                    "View some statuses in the messaging app first, then come back.",
                                     textAlign = TextAlign.Center,
                                     color = TextSecondary,
                                     fontSize = 14.sp
@@ -672,7 +672,7 @@ fun EmptyStateContent(isBusiness: Boolean, onDetectClicked: (Uri?) -> Unit) {
             Text("One-Time Setup", fontWeight = FontWeight.ExtraBold, fontSize = 22.sp, color = TextPrimary)
             Spacer(modifier = Modifier.height(10.dp))
             Text(
-                text = "Grant access to the ${if (isBusiness) "WA Business" else "WhatsApp"} statuses folder.\n\nOn the next screen, navigate to:\nAndroid → media → ${if (isBusiness) "com.whatsapp.w4b" else "com.whatsapp"} → WhatsApp → Media → .Statuses\nThen tap \"Use this folder\".",
+                text = "Grant access to the ${if (isBusiness) "Business" else "Personal"} status directory.\n\nUsually, the folder opens automatically. Just tap \"Use this folder\" at the bottom.\n\nIf it doesn't open, manually navigate to:\nAndroid → media → com.wa${if (isBusiness) ".w4b" else ""} → WA${if (isBusiness) " Business" else ""} → Media → .Statuses",
                 textAlign = TextAlign.Center,
                 color = TextSecondary,
                 lineHeight = 23.sp,

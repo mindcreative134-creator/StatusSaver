@@ -6,9 +6,7 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"  android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
 
-    <!-- Android 13+ (API 33) -->
-    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
-    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!-- Android 13+ (API 33) — storage permissions not required since we use SAF and MediaStore -->
 
     <!-- Internet for AdMob -->
     <uses-permission android:name="android.permission.INTERNET" />

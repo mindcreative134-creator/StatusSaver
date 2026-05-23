@@ -44,15 +44,15 @@ private val onboardPages = listOf(
         iconBg = Color.White.copy(alpha = 0.2f),
         gradientColors = listOf(Color(0xFF00C853), Color(0xFF00A84F)),
         title = "Save Statuses Instantly",
-        subtitle = "Download WhatsApp & WA Business statuses — images and videos — with a single tap, directly to your gallery.",
-        badge = "WhatsApp + Business"
+        subtitle = "Download statuses from your messaging apps — images and videos — with a single tap, directly to your gallery.",
+        badge = "Dual Support"
     ),
     OnboardPage(
         icon = Icons.Default.RemoveRedEye,
         iconBg = Color.White.copy(alpha = 0.2f),
         gradientColors = listOf(Color(0xFF1A73E8), Color(0xFF0D47A1)),
         title = "View First, Save Later",
-        subtitle = "Open WhatsApp and view the status you want to save. Once viewed, come back here — it'll be ready to download.",
+        subtitle = "Open the messaging app and view the status you want to save. Once viewed, come back here — it'll be ready to download.",
         badge = "Step 1 → 2 → Done"
     ),
     OnboardPage(
@@ -60,7 +60,7 @@ private val onboardPages = listOf(
         iconBg = Color.White.copy(alpha = 0.2f),
         gradientColors = listOf(Color(0xFF7C3AED), Color(0xFF4C1D95)),
         title = "Your Gallery, Forever",
-        subtitle = "Saved media goes straight to Pictures/StatusSaver and Movies/StatusSaver. Access anytime, even offline.",
+        subtitle = "Saved media goes straight to Pictures/StatusSaver & Videos/StatusSaver. Access anytime, even offline.",
         badge = "100% Private"
     )
 )

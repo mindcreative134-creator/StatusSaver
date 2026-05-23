@@ -1,7 +1,7 @@
 Add-Type -AssemblyName System.Drawing
 
-$srcPath = "C:\Users\91700\.gemini\antigravity\brain\f4fd2308-28f4-42ef-95a3-8b25dc4f73c9\icon_option_3_1777822507977.png"
-$resBase = "C:\Users\91700\Desktop\StatusSaver\app\src\main\res"
+$srcPath = "C:\Users\91700\.gemini\antigravity-ide\brain\27e92b3d-415f-4a39-a04b-80da7439c7b3\app_icon_logo_1779438435931.png"
+$resBase = "C:\Users\91700\Downloads\status saver\StatusSaver-1\app\src\main\res"
 
 $folders = @("mipmap-mdpi","mipmap-hdpi","mipmap-xhdpi","mipmap-xxhdpi","mipmap-xxxhdpi")
 $px      = @(48, 72, 96, 144, 192)
@@ -45,7 +45,7 @@ $g512   = [System.Drawing.Graphics]::FromImage($bmp512)
 $g512.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
 $g512.DrawImage($src, 0, 0, 512, 512)
 $g512.Dispose()
-$bmp512.Save("C:\Users\91700\Desktop\StatusSaver\playstore_icon_512.png", [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp512.Save("C:\Users\91700\Downloads\status saver\StatusSaver-1\playstore_icon_512.png", [System.Drawing.Imaging.ImageFormat]::Png)
 $bmp512.Dispose()
 
 $src.Dispose()
